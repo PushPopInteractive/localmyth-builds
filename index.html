@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Install Local Myth</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { margin:0; min-height:100vh; display:flex; flex-direction:column;
+    align-items:center; justify-content:center; gap:22px; padding:34px 24px;
+    font-family:-apple-system,system-ui,sans-serif; text-align:center;
+    background:radial-gradient(120% 90% at 50% 0%, #1c2a28 0%, #141a1b 55%, #0b0f10 100%);
+    color:#efe7d2; }
+  .icon { width:112px; height:112px; border-radius:25px; box-shadow:0 10px 40px rgba(216,184,111,.35);
+    background-size:cover; }
+  h1 { margin:0; font-size:30px; letter-spacing:.3px; }
+  .ver { margin:0; color:#b3ac95; font-size:15px; }
+  a.install { display:block; width:100%; max-width:340px; padding:19px 24px; margin-top:6px;
+    border-radius:16px; font-size:21px; font-weight:700; text-decoration:none; color:#141a1b;
+    background:linear-gradient(180deg,#e7cf8a,#d8b86f); box-shadow:0 8px 26px rgba(216,184,111,.4); }
+  a.install:active { transform:translateY(1px); filter:brightness(.94); }
+  ol { text-align:left; max-width:340px; color:#cfc7ae; font-size:15px; line-height:1.5; padding-left:20px; }
+  .fine { color:#8f886f; font-size:12.5px; max-width:340px; }
+</style></head>
+<body>
+  <div class="icon" style="background-image:url('icon512.png')"></div>
+  <h1>Local Myth</h1>
+  <p class="ver">Latest test build</p>
+  <a class="install" href="itms-services://?action=download-manifest&amp;url=https://github.com/PushPopInteractive/localmyth-builds/releases/download/latest/manifest.plist">Install / Update</a>
+  <ol>
+    <li>Tap <b>Install / Update</b> above.</li>
+    <li>Tap <b>Install</b> when iPhone asks.</li>
+    <li>Close Safari and check your Home Screen — it updates the app you already have.</li>
+  </ol>
+  <p class="fine">Open this page in <b>Safari</b> (not Chrome). If nothing happens, wait a few seconds and tap again — the build may still be finishing upload.</p>
+</body></html>
